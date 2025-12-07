@@ -1,0 +1,123 @@
+/* ===== WRAPPER ===== */
+.wrapper {
+  max-width: 950px;
+  margin: 40px auto;
+  padding: 25px 30px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  animation: fade 0.4s ease-in-out;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== GRID ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.dayName {
+  text-align: center;
+  font-weight: bold;
+  opacity: 0.7;
+  padding-bottom: 8px;
+}
+
+/* ===== HEADER ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.nav button {
+  margin: 0 6px;
+  padding: 6px 14px;
+  font-weight: 600;
+  border-radius: 10px;
+}
+
+/* ===== DAY CELLS ===== */
+.cell {
+  min-height: 95px;
+  background: #f8f9fc;
+  border-radius: 12px;
+  padding: 10px;
+  cursor: pointer;
+  position: relative;
+  transition: 0.25s;
+  border: 1px solid transparent;
+}
+
+.cell:hover {
+  border: 1px solid #d0d7ff;
+  background: #eef1ff;
+}
+
+.inactive {
+  opacity: 0.4;
+}
+
+.today {
+  border: 2px solid #3b82f6;
+}
+
+.number {
+  font-weight: 600;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  background: #ff5252;
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  border-radius: 50%;
+}
+
+/* ===== MODAL ===== */
+.overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal {
+  background: white;
+  padding: 25px;
+  width: 450px;
+  border-radius: 18px;
+  animation: pop 0.3s ease;
+}
+
+textarea {
+  width: 100%;
+  height: 160px;
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  resize: none;
+}
+
+@keyframes pop {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}

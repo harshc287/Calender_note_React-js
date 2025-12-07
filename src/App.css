@@ -1,0 +1,69 @@
+/* Calendar Grid */
+.calendar-container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.08);
+}
+
+.calendar-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 12px;
+}
+
+/* Individual Day Cell */
+.day-cell {
+  padding: 18px;
+  border-radius: 12px;
+  background: #f5f7fa;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.25s ease;
+  min-height: 70px;
+  position: relative;
+}
+
+.day-cell:hover {
+  background: #dfe7f1;
+  transform: translateY(-3px);
+}
+
+.day-number {
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.note-indicator {
+  width: 8px;
+  height: 8px;
+  background: #ff6b6b;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+}
+
+/* Modal */
+.modal-input {
+  height: 120px;
+  resize: none;
+  border-radius: 10px;
+}
+
+/* Smooth fade-in */
+.fade-in {
+  animation: fade 0.4s ease-in-out;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
